@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz - Mercado de Trabalho</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="quiz-container">
+
+    <div id="quiz">
+
+      <div class="topo">
+        <h1>Você decide o futuro da IA</h1>
+        <p>
+          Responda as perguntas abaixo e descubra mais sobre
+          o seu perfil para o mercado de trabalho.
+        </p>
+      </div>
+
+      <div id="question-container"></div>
+
+      <button id="next-btn">Próxima</button>
+
+    </div>
+
+    <div id="result" class="hidden">
+      <h2>Resultado</h2>
+      <p id="result-text"></p>
+
+      <button onclick="location.reload()">
+        Refazer Quiz
+      </button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
